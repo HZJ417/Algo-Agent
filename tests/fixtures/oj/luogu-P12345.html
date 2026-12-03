@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="csrf-token" content="1796305306:QgEyw37L5x3zHcl+ldHyQsh7wovseZGrOoRnYwfplEI=">
+    <meta name="renderer" content="webkit">
+    <script>
+        window.__feInitLocalTime = new Date().getTime() / 1000;
+        window.__feConfigVersion = '748e02b96af555fb'; window.__feConfigRequest = '\/_lfe\/config'; window.__fePhoneHomeCall = 'https\u003A\/\/moshimoshi\u003Aagltb3noatpwohhuenb5ag1tc2jsnnl3\u0040errtrack.luogu.com.cn\/lotlp1';        window.__luoguTagVersion = 'zh\u002DCN\/2026120220'; window.__luoguTagRequest = '\/_lfe\/tags';
+    </script>
+    <title>P12345 [蓝桥杯 2025 省 A 第二场] 双子星的讯息 - 洛谷</title>
+    <link rel="icon" href="https://fecdn.luogu.com.cn/favicon.ico">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'unsafe-eval' 'unsafe-inline' luogu.com *.luogu.com luogu.com.cn *.luogu.com.cn luogu.org *.luogu.org wss: blob: luoguprivate.oss-cn-hangzhou.aliyuncs.com luogu.oss-cn-hangzhou.aliyuncs.com https://challenges.cloudflare.com https://*.dun.163yun.com https://*.dun.163.com https://*.nosdn.126.net https://*.nosdn.127.net https://nos.netease.com https://cstaticdun.126.net https://cstaticdun1.126.net https://cstaticdun-v6.126.net https://acstatic-dun.126.net; img-src * data:; font-src * data:; worker-src data: blob:; frame-src https://fecdn.luogu.com.cn https://player.bilibili.com https://www.bilibili.com https://challenges.cloudflare.com">
+        <script id="lentille-context" type="application/json">{"instance":"main","template":"problem.show","status":200,"locale":"zh-CN","data":{"problem":{"pid":"P12345","type":"P","name":"[\u84dd\u6865\u676f 2025 \u7701 A \u7b2c\u4e8c\u573a] \u53cc\u5b50\u661f\u7684\u8baf\u606f","difficulty":2,"fullScore":100,"tags":[62,72,363],"totalSubmit":3085,"totalAccepted":1634,"flag":5,"provider":{"uid":8457,"avatar":"https:\/\/cdn.luogu.com.cn\/upload\/usericon\/8457.png","name":"chen_zhe","slogan":"Aya \u6572\u53ef\u7231\u7684~~","badge":"Aya","isAdmin":true,"isBanned":false,"color":"Purple","ccfLevel":6,"xcpcLevel":0,"background":"https:\/\/cdn.luogu.com.cn\/upload\/image_hosting\/h1pl4exd.png","isRoot":true},"contenu":{"name":"[\u84dd\u6865\u676f 2025 \u7701 A \u7b2c\u4e8c\u573a] \u53cc\u5b50\u661f\u7684\u8baf\u606f","background":"","description":"\u5728\u591c\u7a7a\u4e0b\uff0c\u53cc\u5b50\u661f\u95ea\u70c1\uff0c\u636e\u8bf4\u5b83\u4eec\u85cf\u7740\u5b87\u5b99\u7684\u79d8\u5bc6\u3002\u5929\u6587\u5b66\u5bb6\u5c0f\u84dd\u5b88\u7740\u53e4\u6734\u7684\u671b\u8fdc\u955c\uff0c\u7ffb\u5f00\u4e00\u672c\u6cdb\u9ec4\u7684\u661f\u56fe\u3002\u56fe\u4e0a\u6807\u6ce8\u4e86\u4e24\u4e32\u6570\u5b57\uff1a$20255202$ \u548c $10244201$\u3002\u65c1\u8fb9\u7684\u7b14\u8bb0\u5199\u9053\uff1a\u82e5\u6709\u4e00\u6b63\u6574\u6570 $n$\uff0c\u4f7f $n + 20255202$ \u4e0e $n + 10244201$ \u5747\u4e3a\u5b8c\u5168\u5e73\u65b9\u6570\uff0c\u4fbf\u80fd\u89e3\u9501\u53cc\u5b50\u661f\u7684\u8baf\u606f\u3002\u5c0f\u84dd\u70b9\u4eae\u6cb9\u706f\uff0c\u51b3\u5fc3\u8ffd\u5bfb\u7b54\u6848\u3002\n\n\u5b8c\u5168\u5e73\u65b9\u6570\u6307\u4e00\u4e2a\u6574\u6570\u53ef\u4ee5\u8868\u793a\u4e3a\u67d0\u4e2a\u6574\u6570\u7684\u5e73\u65b9\u3002\u4f8b\u5982\uff0c$1 = 1^2$\u3001$4 = 2^2$\u3001$9 = 3^2$ \u7b49\u90fd\u662f\u5b8c\u5168\u5e73\u65b9\u6570\u3002\u5177\u4f53\u5730\uff0c\u5982\u679c\u4e00\u4e2a\u6574\u6570 $k$ \u6ee1\u8db3 $k = m^2$\uff08\u5176\u4e2d $m$ \u662f\u6574\u6570\uff09\uff0c\u90a3\u4e48 $k$ \u5c31\u662f\u4e00\u4e2a\u5b8c\u5168\u5e73\u65b9\u6570\u3002\n\n\u73b0\u5728\uff0c\u8bf7\u4f60\u5e2e\u5c0f\u84dd\u6c42\u51fa\u7b26\u5408\u6761\u4ef6\u7684\u6b63\u6574\u6570 $n$ \u7684\u4e2a\u6570\u3002","formatI":"","formatO":"\u8fd9\u662f\u4e00\u9053\u7ed3\u679c\u586b\u7a7a\u7684\u9898\uff0c\u4f60\u53ea\u9700\u8981\u7b97\u51fa\u7ed3\u679c\u540e\u63d0\u4ea4\u5373\u53ef\u3002\u672c\u9898\u7684\u7ed3\u679c\u4e3a\u4e00\u4e2a\u6574\u6570\uff0c\u5728\u63d0\u4ea4\u7b54\u6848\u65f6\u53ea\u9700\u8981**\u7f16\u5199\u4e00\u4e2a\u7a0b\u5e8f\u8f93\u51fa\u8fd9\u4e2a\u6574\u6570**\uff0c\u8f93\u51fa\u591a\u4f59\u7684\u5185\u5bb9\u5c06\u65e0\u6cd5\u5f97\u5206\u3002","hint":"","locale":"zh-CN"},"content":{"name":"[\u84dd\u6865\u676f 2025 \u7701 A \u7b2c\u4e8c\u573a] \u53cc\u5b50\u661f\u7684\u8baf\u606f","background":"","description":"\u5728\u591c\u7a7a\u4e0b\uff0c\u53cc\u5b50\u661f\u95ea\u70c1\uff0c\u636e\u8bf4\u5b83\u4eec\u85cf\u7740\u5b87\u5b99\u7684\u79d8\u5bc6\u3002\u5929\u6587\u5b66\u5bb6\u5c0f\u84dd\u5b88\u7740\u53e4\u6734\u7684\u671b\u8fdc\u955c\uff0c\u7ffb\u5f00\u4e00\u672c\u6cdb\u9ec4\u7684\u661f\u56fe\u3002\u56fe\u4e0a\u6807\u6ce8\u4e86\u4e24\u4e32\u6570\u5b57\uff1a$20255202$ \u548c $10244201$\u3002\u65c1\u8fb9\u7684\u7b14\u8bb0\u5199\u9053\uff1a\u82e5\u6709\u4e00\u6b63\u6574\u6570 $n$\uff0c\u4f7f $n + 20255202$ \u4e0e $n + 10244201$ \u5747\u4e3a\u5b8c\u5168\u5e73\u65b9\u6570\uff0c\u4fbf\u80fd\u89e3\u9501\u53cc\u5b50\u661f\u7684\u8baf\u606f\u3002\u5c0f\u84dd\u70b9\u4eae\u6cb9\u706f\uff0c\u51b3\u5fc3\u8ffd\u5bfb\u7b54\u6848\u3002\n\n\u5b8c\u5168\u5e73\u65b9\u6570\u6307\u4e00\u4e2a\u6574\u6570\u53ef\u4ee5\u8868\u793a\u4e3a\u67d0\u4e2a\u6574\u6570\u7684\u5e73\u65b9\u3002\u4f8b\u5982\uff0c$1 = 1^2$\u3001$4 = 2^2$\u3001$9 = 3^2$ \u7b49\u90fd\u662f\u5b8c\u5168\u5e73\u65b9\u6570\u3002\u5177\u4f53\u5730\uff0c\u5982\u679c\u4e00\u4e2a\u6574\u6570 $k$ \u6ee1\u8db3 $k = m^2$\uff08\u5176\u4e2d $m$ \u662f\u6574\u6570\uff09\uff0c\u90a3\u4e48 $k$ \u5c31\u662f\u4e00\u4e2a\u5b8c\u5168\u5e73\u65b9\u6570\u3002\n\n\u73b0\u5728\uff0c\u8bf7\u4f60\u5e2e\u5c0f\u84dd\u6c42\u51fa\u7b26\u5408\u6761\u4ef6\u7684\u6b63\u6574\u6570 $n$ \u7684\u4e2a\u6570\u3002","formatI":"","formatO":"\u8fd9\u662f\u4e00\u9053\u7ed3\u679c\u586b\u7a7a\u7684\u9898\uff0c\u4f60\u53ea\u9700\u8981\u7b97\u51fa\u7ed3\u679c\u540e\u63d0\u4ea4\u5373\u53ef\u3002\u672c\u9898\u7684\u7ed3\u679c\u4e3a\u4e00\u4e2a\u6574\u6570\uff0c\u5728\u63d0\u4ea4\u7b54\u6848\u65f6\u53ea\u9700\u8981**\u7f16\u5199\u4e00\u4e2a\u7a0b\u5e8f\u8f93\u51fa\u8fd9\u4e2a\u6574\u6570**\uff0c\u8f93\u51fa\u591a\u4f59\u7684\u5185\u5bb9\u5c06\u65e0\u6cd5\u5f97\u5206\u3002","hint":"","locale":"zh-CN"},"attachments":[],"showScore":true,"acceptSolution":false,"acceptLanguages":[5,1,2,28,3,4,11,12,27,34,7,25,8,33,15,14,19,30,31,32,21,22,17,9,16,13,23],"samples":[],"limits":{"time":[1000],"memory":[524288]}},"translations":{"zh-CN":{"name":"[\u84dd\u6865\u676f 2025 \u7701 A \u7b2c\u4e8c\u573a] \u53cc\u5b50\u661f\u7684\u8baf\u606f","background":"","description":"\u5728\u591c\u7a7a\u4e0b\uff0c\u53cc\u5b50\u661f\u95ea\u70c1\uff0c\u636e\u8bf4\u5b83\u4eec\u85cf\u7740\u5b87\u5b99\u7684\u79d8\u5bc6\u3002\u5929\u6587\u5b66\u5bb6\u5c0f\u84dd\u5b88\u7740\u53e4\u6734\u7684\u671b\u8fdc\u955c\uff0c\u7ffb\u5f00\u4e00\u672c\u6cdb\u9ec4\u7684\u661f\u56fe\u3002\u56fe\u4e0a\u6807\u6ce8\u4e86\u4e24\u4e32\u6570\u5b57\uff1a$20255202$ \u548c $10244201$\u3002\u65c1\u8fb9\u7684\u7b14\u8bb0\u5199\u9053\uff1a\u82e5\u6709\u4e00\u6b63\u6574\u6570 $n$\uff0c\u4f7f $n + 20255202$ \u4e0e $n + 10244201$ \u5747\u4e3a\u5b8c\u5168\u5e73\u65b9\u6570\uff0c\u4fbf\u80fd\u89e3\u9501\u53cc\u5b50\u661f\u7684\u8baf\u606f\u3002\u5c0f\u84dd\u70b9\u4eae\u6cb9\u706f\uff0c\u51b3\u5fc3\u8ffd\u5bfb\u7b54\u6848\u3002\n\n\u5b8c\u5168\u5e73\u65b9\u6570\u6307\u4e00\u4e2a\u6574\u6570\u53ef\u4ee5\u8868\u793a\u4e3a\u67d0\u4e2a\u6574\u6570\u7684\u5e73\u65b9\u3002\u4f8b\u5982\uff0c$1 = 1^2$\u3001$4 = 2^2$\u3001$9 = 3^2$ \u7b49\u90fd\u662f\u5b8c\u5168\u5e73\u65b9\u6570\u3002\u5177\u4f53\u5730\uff0c\u5982\u679c\u4e00\u4e2a\u6574\u6570 $k$ \u6ee1\u8db3 $k = m^2$\uff08\u5176\u4e2d $m$ \u662f\u6574\u6570\uff09\uff0c\u90a3\u4e48 $k$ \u5c31\u662f\u4e00\u4e2a\u5b8c\u5168\u5e73\u65b9\u6570\u3002\n\n\u73b0\u5728\uff0c\u8bf7\u4f60\u5e2e\u5c0f\u84dd\u6c42\u51fa\u7b26\u5408\u6761\u4ef6\u7684\u6b63\u6574\u6570 $n$ \u7684\u4e2a\u6570\u3002","formatI":"","formatO":"\u8fd9\u662f\u4e00\u9053\u7ed3\u679c\u586b\u7a7a\u7684\u9898\uff0c\u4f60\u53ea\u9700\u8981\u7b97\u51fa\u7ed3\u679c\u540e\u63d0\u4ea4\u5373\u53ef\u3002\u672c\u9898\u7684\u7ed3\u679c\u4e3a\u4e00\u4e2a\u6574\u6570\uff0c\u5728\u63d0\u4ea4\u7b54\u6848\u65f6\u53ea\u9700\u8981**\u7f16\u5199\u4e00\u4e2a\u7a0b\u5e8f\u8f93\u51fa\u8fd9\u4e2a\u6574\u6570**\uff0c\u8f93\u51fa\u591a\u4f59\u7684\u5185\u5bb9\u5c06\u65e0\u6cd5\u5f97\u5206\u3002","hint":"","locale":"zh-CN"}},"bookmarked":false,"contest":null,"contestProblems":null,"contestOrigin":null,"vjudgeUsername":null,"lastLanguage":null,"lastCode":"","lastCodeAt":null,"recommendations":[],"forum":{"name":"P12345 [\u84dd\u6865\u676f 2025 \u7701 A \u7b2c\u4e8c\u573a] \u53cc\u5b50\u661f\u7684\u8baf\u606f","type":2,"slug":"P12345","color":"orange-3"},"discussions":[{"id":1076505,"title":"\u7533\u8bf7\u64a4\u4e0b\u9898\u89e3+\u6dfb\u52a0\u9898\u89e3","author":{"uid":609926,"avatar":"https:\/\/cdn.luogu.com.cn\/upload\/usericon\/609926.png","name":"Aveiro7","slogan":"12","badge":null,"isAdmin":false,"isBanned":false,"color":"Green","ccfLevel":5,"xcpcLevel":0,"background":"https:\/\/cdn.luogu.com.cn\/upload\/image_hosting\/r64odyot.png"},"time":1745657974}],"locale":"zh-CN","canEdit":false},"user":null,"time":1796218906.724751}</script>            <script src="https://fecdn.luogu.com.cn/columba/loader.20261127-2387.js" charset="utf-8" defer></script>
+    <link rel="stylesheet" href="https://fecdn.luogu.com.cn/columba/loader.20261127-2387.css" />
+    <script src="https://fecdn.luogu.com.cn/columba/vendor.20261127-2387.js" charset="utf-8" defer></script>
+        <script type="application/ld+json">{"@context":"https:\/\/schema.org","name":"P12345 [\u84dd\u6865\u676f 2025 \u7701 A \u7b2c\u4e8c\u573a] \u53cc\u5b50\u661f\u7684\u8baf\u606f","description":"\u5728\u591c\u7a7a\u4e0b\uff0c\u53cc\u5b50\u661f\u95ea\u70c1\uff0c\u636e\u8bf4\u5b83\u4eec\u85cf\u7740\u5b87\u5b99\u7684\u79d8\u5bc6\u3002\u5929\u6587\u5b66\u5bb6\u5c0f\u84dd\u5b88\u7740\u53e4\u6734\u7684\u671b\u8fdc\u955c\uff0c\u7ffb\u5f00\u4e00\u672c\u6cdb\u9ec4\u7684\u661f\u56fe\u3002\u56fe\u4e0a\u6807\u6ce8\u4e86\u4e24\u4e32\u6570\u5b57\uff1a20255202 \u548c 10244201\u3002\u65c1\u8fb9\u7684\u7b14\u8bb0\u5199\u9053\uff1a\u82e5\u6709\u4e00\u6b63\u6574\u6570 n\uff0c\u4f7f n + 20255202 \u4e0e n + 10244201\u2026"}</script>
+    <link rel="canonical" href="https://www.luogu.com.cn/problem/P12345" />
+            <link rel="alternate" hreflang="zh-CN" href="https://www.luogu.com.cn/problem/P12345?lang=zh-CN" />
+        <meta property="og:locale" content="zh-CN" />
+        <meta property="og:site_name" content="洛谷" />
+    <meta property="og:title" content="P12345 [蓝桥杯 2025 省 A 第二场] 双子星的讯息" />
+    <meta property="og:description" content="在夜空下，双子星闪烁，据说它们藏着宇宙的秘密。天文学家小蓝守着古朴的望远镜，翻开一本泛黄的星图。图上标注了两串数字：20255202 和 10244201。旁边的笔记写道：若有一正整数 n，使 n + 20255202 与 n + 10244201…" />
+    <meta property="og:url" content="https://www.luogu.com.cn/problem/P12345" />
+        <script id="luogu-theme" type="application/json">{"id":1,"lNavi":{"back":"#ffffff","fore":"#262626","logo":null},"lBody":{"back":"#f0f4fa","blur":1000,"fade":1000,"image":"https:\/\/cdn.luogu.com.cn\/images\/bg\/fe\/luogu4-bg-l.jpg","midOpts":{"size":"cover"}},"dNavi":{"back":"#1d2025","fore":"#ffffff","logo":"#ffffff"},"dBody":{"back":"#0d1018","blur":1000,"fade":1000,"image":"https:\/\/cdn.luogu.com.cn\/images\/bg\/fe\/luogu4-bg-d.jpg","midOpts":{"size":"cover"}}}</script>
+    <style></style>
+</head>
+<body>
+<div id="app">
+    <noscript>
+        <h3>请<b style="color:#f00;">不要禁用</b>脚本，否则网页无法正常加载</h3>
+    </noscript>
+        <article lang="zh-CN">
+        <h1>P12345 [蓝桥杯 2025 省 A 第二场] 双子星的讯息</h1>
+
+        
+        <section>
+            <h2>题目描述</h2>
+            <div>
+                                    在夜空下，双子星闪烁，据说它们藏着宇宙的秘密。天文学家小蓝守着古朴的望远镜，翻开一本泛黄的星图。图上标注了两串数字：$20255202$ 和 $10244201$。旁边的笔记写道：若有一正整数 $n$，使 $n + 20255202$ 与 $n + 10244201$ 均为完全平方数，便能解锁双子星的讯息。小蓝点亮油灯，决心追寻答案。
+
+完全平方数指一个整数可以表示为某个整数的平方。例如，$1 = 1^2$、$4 = 2^2$、$9 = 3^2$ 等都是完全平方数。具体地，如果一个整数 $k$ 满足 $k = m^2$（其中 $m$ 是整数），那么 $k$ 就是一个完全平方数。
+
+现在，请你帮小蓝求出符合条件的正整数 $n$ 的个数。
+                            </div>
+        </section>
+
+        <section>
+            <h2>输入格式</h2>
+            <div>
+                                    <i>无</i>
+                            </div>
+        </section>
+
+        <section>
+            <h2>输出格式</h2>
+            <div>
+                                    这是一道结果填空的题，你只需要算出结果后提交即可。本题的结果为一个整数，在提交答案时只需要**编写一个程序输出这个整数**，输出多余的内容将无法得分。
+                            </div>
+        </section>
+
+            </article>
+</div>
+</body>
+</html>

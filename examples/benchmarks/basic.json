@@ -1,0 +1,10 @@
+{
+  "name": "local-basic-v1",
+  "problems": [
+    { "id": "sum", "category": "arithmetic", "file": "../problems/a-plus-b.md" },
+    { "id": "intervals", "category": "greedy", "file": "../problems/intervals.md" },
+    { "id": "lower-bound", "category": "binary-search", "file": "../problems/lower-bound.md" },
+    { "id": "shortest-path", "category": "graph", "file": "../problems/shortest-path.md" },
+    { "id": "knapsack", "category": "dynamic-programming", "file": "../problems/knapsack.md" }
+  ]
+}
